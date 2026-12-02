@@ -123,7 +123,16 @@ date 12/2
 finished building the race track and raced
 
 <h1>1st track</h1#
-race one was a figure 8 track of 3 laps around the track
+<b> one was a figure 8 track of 3 laps around the track
+race one 
+1st time stop 1.17
+2nd time stop 1.20
+race two
+1st 1.09
+2nd 49
+race three 
+1st 1.20
+2nd 1.43</b>race one was a figure 8 track of 3 laps around the track
 race one 
 1st time stop 1.17
 2nd time stop 1.20
