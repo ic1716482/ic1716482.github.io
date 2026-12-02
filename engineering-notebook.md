@@ -148,3 +148,9 @@ race four
 race five
 1st 47
 2nd 49
+race six
+1st 59
+2nd 65
+race seven
+1st 57
+2nd 1.10
