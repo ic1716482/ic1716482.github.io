@@ -16,5 +16,5 @@ Click here to go to my notebook → [Notebook](notebook.md)
 
 Click here to go to my notebook → [Engineering Notebook](engineering-notebook.md)
 
-Click here to go to my robo rally → [robo rally](roborally)
+Click here to go to my robo rally → [robo rally](roborally.md)
 
